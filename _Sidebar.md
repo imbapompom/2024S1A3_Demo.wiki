@@ -1,5 +1,5 @@
-1. [Home and Introduction](https://github.com/COMP90054-classroom/pacman-contest-agent/wiki)
-2. [Design Choices (Offense/Defense)](Design-Choices)
+1. [Home and Introduction](https://github.com/imbapompom/2024S1A3_Demo/wiki)
+2. [Design Choices (Offense/Defense)](Problem Analysis)
 
     2.1 [Approach One](AI-Method-1)
 
