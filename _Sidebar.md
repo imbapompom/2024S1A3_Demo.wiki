@@ -1,5 +1,5 @@
 1. [Home and Introduction](https://github.com/imbapompom/2024S1A3_Demo/wiki)
-2. [Design Choices (Offense/Defense)](Problem Analysis)
+2. [Problem Analysis](Problem Analysis)
 
     2.1 [Approach One](AI-Method-1)
 
