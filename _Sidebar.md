@@ -6,5 +6,5 @@
     2.2 [Approach Two](AI-Method-2.md)
 
     2.3 [Approach Three](AI-Method-3.md)
-3. [Evolution and Experiments](Evolution)
-4. [Conclusions and Reflections](Conclusions-and-Reflections)
+3. [Experiment](Experiment.md)
+4. [Conclusions and Reflections](Conclusions-and-Reflections.md)
